@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — the household budget, balanced at a glance</title>
+<meta name="description" content="HomeLedger is the Rivera household's budget: income, spending, bills, savings goals and reports, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <span class="brand-name">HomeLedger</span>
+    <span class="brand-tag">Rivera household</span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/income" data-route="income">Income</a>
+    <a href="#/expenses" data-route="expenses">Expenses</a>
+    <a href="#/categories" data-route="categories">Categories</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="month-picker">
+    <label for="month-select">Month</label>
+    <select id="month-select" aria-label="Choose month"></select>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="foot">
+  <p>HomeLedger keeps the Rivera household's money in one place. Figures are the household's own records for the month shown; add an expense or a payment and the totals update at once.</p>
+  <p class="foot-note">Built as a static site — no accounts, no tracking, no network requests.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
